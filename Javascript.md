@@ -38,5 +38,3 @@ Algunos usos específicos de JavaScript en desarrollo web:
 
 JavaScript está considerado como un lenguaje de programación del lado del cliente. Esto quiere decir que opera en el navegador del usuario y no funciona en un dispositivo externo. Un ejemplo de un lenguaje que no está del lado del cliente sería MySQL, un lenguaje del lado del servidor que gestiona peticiones de cualquier base de datos.
 Por otro lado, JavaScript no requiere que nada se descargue a los dispositivos del usuario, ya que los navegadores modernos tienen el software requerido integrado a ellos. Esto hace que JavaScript sea más amigable con el usuario que otros lenguajes.
-
-![image](https://github.com/CodeSystem2022/CodeBaires_TercerSemestre/as
